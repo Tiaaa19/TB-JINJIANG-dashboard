@@ -1,10 +1,24 @@
 name: Scheduled public opinion monitoring
 
+run-name: >-
+  ${{
+    inputs.request_id && format('manual monitor {0}', inputs.request_id) || 'scheduled monitoring'
+  }}
+
 on:
   schedule:
     # GitHub Actions cron uses UTC. These correspond to 09:00, 14:00 and 17:00 Asia/Shanghai.
     - cron: "0 1,6,9 * * *"
   workflow_dispatch:
+    inputs:
+      request_id:
+        description: "Unique id for a manual dashboard request"
+        required: false
+        type: string
+      requested_at:
+        description: "Button click time in ISO 8601 (Asia/Shanghai)"
+        required: false
+        type: string
 
 permissions:
   contents: write
@@ -27,6 +41,8 @@ jobs:
           python-version: "3.13"
 
       - name: Run public monitoring
+        env:
+          MONITOR_REQUESTED_AT: ${{ inputs.requested_at }}
         run: python scripts/monitor.py
 
       - name: Commit monitoring updates
