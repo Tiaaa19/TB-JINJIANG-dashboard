@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:11:01+08:00",
+  "updatedAt": "2026-12-04T08:52:41+08:00",
   "scheduleTimezone": "Asia/Shanghai",
   "queries": [
     "\"TB JINJIANG\" (CULines OR \"China United Lines\" OR 中联航运)",
@@ -125,38 +125,6 @@
       "url": "https://www.linkedin.com/posts/synmax-maritime_collision-persiangulf-tbjinjiang-activity-7519414128067751937-DegE",
       "action": "如出现转载，应以船东声明纠正空载推断",
       "owner": "PR/法务"
-    },
-    {
-      "date": "10-12",
-      "level": "黄",
-      "topic": "事故与救助",
-      "platform": "linkedin.com",
-      "source": "#collision #persiangulf #tbjinjiang #photini # ... - LinkedIn",
-      "channel": "公开网页索引",
-      "summary": "On the 13th of October 2026, at 01:02 UTC, the TB JINJIANG (MMSI 636024184) broadcast a distress call reporting a #collision in the #PersianGulf. The call did not identify the other vessel...",
-      "lang": "英文",
-      "sentiment": "负面",
-      "evidenceType": "公开索引新记录",
-      "verification": "机器初筛｜需人工复核正文",
-      "url": "https://www.linkedin.com/posts/synmax-maritime_collision-persiangulf-tbjinjiang-activity-7519414128067751937-DegE",
-      "action": "复核原文与公司关联程度；必要时纳入人工研判",
-      "owner": "PR/客服"
-    },
-    {
-      "date": "12-01",
-      "level": "橙",
-      "topic": "客户与索赔",
-      "platform": "ship-tracker.org",
-      "source": "TB JINJIANG Ship Tracker – IMO 9143116",
-      "channel": "公开网页索引",
-      "summary": "The live ship tracker above provides the currently available map-based AIS view for TB JINJIANG. AIS positions can be delayed, incomplete or temporarily unavailable and should not be used for navigation.",
-      "lang": "英文",
-      "sentiment": "负面",
-      "evidenceType": "公开索引新记录",
-      "verification": "机器初筛｜需人工复核正文",
-      "url": "https://ship-tracker.org/tb-jinjiang/",
-      "action": "复核原文与公司关联程度；必要时纳入人工研判",
-      "owner": "PR/客服"
     }
   ]
 }
